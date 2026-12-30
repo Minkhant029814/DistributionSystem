@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/DistributionSystem.Infrastructure/">
+    <Project Path="DistributionSystem.Infrastructure/DistributionSystem.Infrastructure.csproj" />
+  </Folder>
+  <Project Path="DistributionSystem.API/DistributionSystem.API.csproj" />
+  <Project Path="DistributionSystem.Application/DistributionSystem.Application.csproj" />
+  <Project Path="DistributionSystem.Domain/DistributionSystem.Domain.csproj" />
+  <Project Path="DistributionSystem.IntegrationTests/DistributionSystem.IntegrationTests.csproj" />
+  <Project Path="DistributionSystem.UnitTests/DistributionSystem.UnitTests.csproj" />
+</Solution>
